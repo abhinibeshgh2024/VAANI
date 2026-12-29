@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Vaani Translate</string>
+    <string name="app_tagline">Speak Freely. Understand Everyone.</string>
+    <string name="cd_vaani_logo">Vaani Translate logo</string>
+    <string name="cd_swap_languages">Swap source and target languages</string>
+    <string name="cd_start_listening">Start listening</string>
+    <string name="cd_stop_listening">Stop listening</string>
+    <string name="cd_play_audio">Play translation audio</string>
+    <string name="cd_stop_audio">Stop audio playback</string>
+    <string name="cd_copy_text">Copy text to clipboard</string>
+    <string name="cd_toggle_favourite">Toggle favourite status</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_open_packs">Manage language packs</string>
+    <string name="cd_capture_photo">Capture photo for text recognition</string>
+    <string name="cd_pick_gallery">Pick image from gallery</string>
+    <string name="offline_notice_no_cloud">Core translation, speech recognition, OCR, and voice playback never send audio or text to the cloud.</string>
+    <string name="mlkit_pivot_notice">Non-English translation pairs use English as an intermediate on-device pivot language. Machine translations are not equivalent to a professional human translator.</string>
+</resources>

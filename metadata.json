@@ -1,0 +1,6 @@
+{
+  "name": "Vaani Translate",
+  "description": "Offline-first native Android voice interpreter and multilingual translator powered by on-device speech recognition, ML Kit Translation, offline TTS, and Camera OCR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
